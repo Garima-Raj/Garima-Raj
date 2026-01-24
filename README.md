@@ -1,6 +1,6 @@
 # Hi, I'm Garima Raj 👋  
 
-🎓 Engineering Student | 📊 Data Analysis | 💻 Python, SQL, Power BI  
+🎓 Engineering Student | 📊 Data Analysis | 💻 Python, SQL, Power BI, C++, DSA
 
 ---
 
