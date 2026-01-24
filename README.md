@@ -46,4 +46,4 @@ Power BI dashboard analyzing global terrorism data to identify trends, attack pa
 
 ## 📫 Connect With Me
 - LinkedIn: linkedin.com/in/garima-raj28
-- Email: garimaraj23@lpu.in
+- Email: garimaraj2005@gmail.com
