@@ -1,3 +1,6 @@
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/b0bf4bfc-2e27-43f6-8d2d-f0b1d63e5ccb" />
+
+
 # Hi, I'm Garima Raj 👋  
 
 🎓 Engineering Student | 📊 Data Analysis | 💻 Python, SQL, Power BI, C++, DSA
