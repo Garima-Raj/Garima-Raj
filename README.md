@@ -1,4 +1,3 @@
-<img width="1308" height="379" alt="image" src="https://github.com/user-attachments/assets/1e599fbb-6da7-46f0-af8b-d80eedfd4955" />
 
 
 # Hi, I'm Garima Raj 👋  
